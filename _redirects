@@ -1,36 +1,76 @@
-# Cloudflare Pages redirects.
-# Apex vs www: the site answers on BOTH; the primary canonical is the apex
-# (dailyfinancecalculator.com). We do NOT catch-all to index.html, because that
-# turns any typo into a soft 404 that Google eventually flags.
+# Cloudflare redirects.
+# Apex vs www: both work; the apex (dailyfinancecalculator.com) is the canonical.
+# We do NOT catch-all to index.html — that turns any typo into a soft 404 that Google eventually flags.
 
-# Legacy .html extensions → clean trailing-slash paths (defensive — no .html
-# files are shipped here, but anyone linking to them lands on the right place).
+# Legacy .html extensions → clean trailing-slash paths (defensive).
 /emi-calculator                           /emi/                            301
 /emi-calculator.html                      /emi/                            301
+/home-loan-emi-calculator                 /home-loan-emi/                  301
+/home-loan-emi-calculator.html            /home-loan-emi/                  301
+/car-loan-emi-calculator                  /car-loan-emi/                   301
+/car-loan-emi-calculator.html             /car-loan-emi/                   301
+/personal-loan-emi-calculator             /personal-loan-emi/              301
+/personal-loan-emi-calculator.html        /personal-loan-emi/              301
 /sip-calculator                           /sip/                            301
 /sip-calculator.html                      /sip/                            301
+/lumpsum-calculator                       /lumpsum/                        301
+/lumpsum-calculator.html                  /lumpsum/                        301
 /fd-calculator                            /fd/                             301
 /fd-calculator.html                       /fd/                             301
+/rd-calculator                            /rd/                             301
+/rd-calculator.html                       /rd/                             301
 /ppf-calculator                           /ppf/                            301
 /ppf-calculator.html                      /ppf/                            301
+/nps-calculator                           /nps/                            301
+/nps-calculator.html                      /nps/                            301
+/sukanya-samriddhi-calculator             /sukanya-samriddhi/              301
+/sukanya-samriddhi-yojana                 /sukanya-samriddhi/              301
+/ssy-calculator                           /sukanya-samriddhi/              301
 /compound-interest-calculator             /compound-interest/              301
 /compound-interest-calculator.html        /compound-interest/              301
 /gst-calculator                           /gst/                            301
 /gst-calculator.html                      /gst/                            301
 /income-tax-calculator                    /income-tax/                     301
 /income-tax-calculator.html               /income-tax/                     301
+/hra-calculator                           /hra/                            301
+/hra-calculator.html                      /hra/                            301
+/gratuity-calculator                      /gratuity/                       301
+/gratuity-calculator.html                 /gratuity/                       301
+/tds-calculator                           /tds/                            301
+/tds-calculator.html                      /tds/                            301
+/capital-gains-calculator                 /capital-gains/                  301
+/capital-gains-calculator.html            /capital-gains/                  301
+/ltcg-calculator                          /capital-gains/                  301
+/stcg-calculator                          /capital-gains/                  301
+/salary-calculator                        /salary-ctc/                     301
+/salary-ctc-calculator                    /salary-ctc/                     301
+/ctc-calculator                           /salary-ctc/                     301
+/take-home-salary-calculator              /salary-ctc/                     301
+/retirement-calculator                    /retirement/                     301
+/retirement-planning-calculator           /retirement/                     301
 /currency-converter.html                  /currency-converter/             301
 
-# No-slash → with-slash (defensive — Cloudflare Pages already does this for
-# directory indexes, but a redirect makes the behaviour explicit).
+# No-slash → with-slash (defensive — CF already does this for directory indexes).
 /emi                                      /emi/                            301
+/home-loan-emi                            /home-loan-emi/                  301
+/car-loan-emi                             /car-loan-emi/                   301
+/personal-loan-emi                        /personal-loan-emi/              301
 /sip                                      /sip/                            301
 /lumpsum                                  /lumpsum/                        301
 /fd                                       /fd/                             301
+/rd                                       /rd/                             301
 /ppf                                      /ppf/                            301
+/nps                                      /nps/                            301
+/sukanya-samriddhi                        /sukanya-samriddhi/              301
 /compound-interest                        /compound-interest/              301
 /gst                                      /gst/                            301
 /income-tax                               /income-tax/                     301
+/hra                                      /hra/                            301
+/gratuity                                 /gratuity/                       301
+/tds                                      /tds/                            301
+/capital-gains                            /capital-gains/                  301
+/salary-ctc                               /salary-ctc/                     301
+/retirement                               /retirement/                     301
 /currency-converter                       /currency-converter/             301
 /about                                    /about/                          301
 /contact                                  /contact/                        301

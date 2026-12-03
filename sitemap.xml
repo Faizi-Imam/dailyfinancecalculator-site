@@ -1,22 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Daily Finance Calculator sitemap.
-  All URLs use the trailing-slash canonical form served by Cloudflare Pages.
+  Daily Finance Calculator sitemap — 21 calculators + 5 legal + home + 404(noindex).
+  All URLs use the trailing-slash canonical form served by Cloudflare.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dailyfinancecalculator.com/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.00</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/emi/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/sip/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/lumpsum/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/income-tax/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/compound-interest/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/fd/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/ppf/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/gst/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/currency-converter/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/about/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/contact/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/privacy/</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/terms/</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
-  <url><loc>https://dailyfinancecalculator.com/disclaimer/</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>1.00</priority></url>
+
+  <url><loc>https://dailyfinancecalculator.com/emi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/home-loan-emi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/car-loan-emi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/personal-loan-emi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+
+  <url><loc>https://dailyfinancecalculator.com/sip/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/lumpsum/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/fd/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/rd/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/ppf/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/nps/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/sukanya-samriddhi/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/compound-interest/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+
+  <url><loc>https://dailyfinancecalculator.com/income-tax/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/hra/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/gratuity/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/tds/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/capital-gains/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/gst/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+
+  <url><loc>https://dailyfinancecalculator.com/salary-ctc/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/retirement/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/currency-converter/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
+
+  <url><loc>https://dailyfinancecalculator.com/about/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/contact/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.50</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/privacy/</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/terms/</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+  <url><loc>https://dailyfinancecalculator.com/disclaimer/</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
 </urlset>

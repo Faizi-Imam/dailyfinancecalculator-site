@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-869Y7XCN08"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-869Y7XCN08');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2401176048519015" crossorigin="anonymous"></script>
+
+  <title>Retirement Planning Calculator India — Corpus & Monthly SIP Needed | Daily Finance Calculator</title>
+  <meta name="description" content="Free Retirement Planning Calculator for India. Instantly estimate the corpus needed for retirement at your current lifestyle and the monthly SIP required to get there." />
+  <meta name="keywords" content="retirement calculator india, retirement planning, retirement corpus calculator, monthly SIP for retirement, inflation adjusted retirement, early retirement calculator" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://dailyfinancecalculator.com/retirement/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailyfinancecalculator.com/retirement/" />
+  <meta property="og:title" content="Retirement Planning Calculator India" />
+  <meta property="og:description" content="Calculate the retirement corpus you need and the monthly SIP to build it." />
+  <meta property="og:site_name" content="Daily Finance Calculator" />
+  <meta property="og:locale" content="en_IN" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Retirement Planning Calculator - Daily Finance Calculator",
+    "url": "https://dailyfinancecalculator.com/retirement/",
+    "description": "Project inflation-adjusted retirement corpus needed and monthly SIP required.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "author": { "@type": "Organization", "name": "Daily Finance Calculator" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a reasonable inflation rate to use?",
+        "acceptedAnswer": { "@type": "Answer", "text": "India's long-term average inflation is 5.5-6.5%. For retirement planning, use 6% as the mainstream assumption. If you expect premium lifestyle inflation (private school, premium healthcare), use 7%." }
+      },
+      {
+        "@type": "Question",
+        "name": "What return should I assume pre-retirement?",
+        "acceptedAnswer": { "@type": "Answer", "text": "For a growth-oriented SIP portfolio (70-80% equity, 30 years horizon), 11-13% is the historical range for Indian equity + modest debt. We default to 12%. Use 9-10% if you prefer a more conservative plan." }
+      },
+      {
+        "@type": "Question",
+        "name": "What return should I assume post-retirement?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Post-retirement portfolios are conservative (20-30% equity, rest in debt/FDs/SCSS). Realistic return is 6-8%. We default to 7%. Remember: 7% nominal with 6% inflation leaves only 1% real purchasing power growth — your corpus must be big enough to last." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I target \"25x annual expense\" as retirement corpus?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The \"25x rule\" (US-origin) implies a 4% safe withdrawal rate. For India with 6% inflation and 7% post-ret return, the real rate is only 0.9%, so you actually need closer to 30-35x annual expense. Our calculator does this correctly via present-value of annuity math." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much more do I need if I retire 5 years earlier?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Retiring at 55 instead of 60 means (a) 5 fewer years of contribution and compounding, and (b) 5 more years of retirement consumption. This typically requires 60-80% more corpus. Rerun the calculator with different retirement ages to see." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I count my EPF / NPS / employer PF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Reduce the monthly SIP shown by what EPF and NPS will contribute. If your EPF accumulates ₹2 crore by retirement, you need ₹6 crore from SIP (for a ₹8 crore target). The calculator assumes zero existing retirement savings." }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../_shared/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="logo" aria-label="Home"><span class="logo-icon">₹</span>Daily Finance <span class="logo-fin">Calculator</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#tools">Calculators</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <header class="calc-page-header">
+    <div class="breadcrumb">
+      <a href="/">Home</a>
+      <span class="breadcrumb-sep">&gt;</span>
+      <a href="/#tools">Calculators</a>
+      <span class="breadcrumb-sep">&gt;</span>
+      <span>Retirement Planner</span>
+    </div>
+    <h1>Retirement Planning Calculator</h1>
+    <p>Estimate the retirement corpus you need to maintain your lifestyle, and the monthly SIP required from today to build it. Factors in inflation, pre-retirement equity returns, and a conservative post-retirement return.</p>
+  </header>
+
+  <div class="calc-layout-container">
+    <div class="calc-main-col">
+
+      <div class="ad-slot-above-fold">
+        <span class="ad-tag-label">Advertisement</span>
+        <ins class="adsbygoogle" style="display:block"
+             data-ad-client="ca-pub-2401176048519015"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="horizontal"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <div class="calc-panel active" style="padding: 0; background: transparent; border: none;">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <h3 class="calc-title">Retirement Details</h3>
+            <p class="calc-desc">Enter your age, retirement goal, current monthly expense, and return assumptions.</p>
+            <div class="input-group">
+              <label for="ret-cur-age">Current Age</label>
+              <input type="number" id="ret-cur-age" value="30" min="18" max="60" step="1" />
+              <input type="range" id="ret-cur-age-r" min="18" max="60" step="1" value="30" class="slider" />
+              <div class="range-labels"><span>18</span><span>60</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-ret-age">Retirement Age</label>
+              <input type="number" id="ret-ret-age" value="60" min="45" max="75" step="1" />
+              <input type="range" id="ret-ret-age-r" min="45" max="75" step="1" value="60" class="slider" />
+              <div class="range-labels"><span>45</span><span>75</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-life-exp">Life Expectancy</label>
+              <input type="number" id="ret-life-exp" value="85" min="65" max="100" step="1" />
+              <input type="range" id="ret-life-exp-r" min="65" max="100" step="1" value="85" class="slider" />
+              <div class="range-labels"><span>65</span><span>100</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-expense">Current Monthly Expense ₹</label>
+              <input type="number" id="ret-expense" value="50000" min="10000" max="500000" step="5000" />
+              <input type="range" id="ret-expense-r" min="10000" max="500000" step="5000" value="50000" class="slider" />
+              <div class="range-labels"><span>₹10K</span><span>₹5L</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-inflation">Inflation Rate (% p.a.)</label>
+              <input type="number" id="ret-inflation" value="6" min="3" max="12" step="0.5" />
+              <input type="range" id="ret-inflation-r" min="3" max="12" step="0.5" value="6" class="slider" />
+              <div class="range-labels"><span>3%</span><span>12%</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-pre-return">Pre-Retirement Return (% p.a.)</label>
+              <input type="number" id="ret-pre-return" value="12" min="6" max="20" step="0.5" />
+              <input type="range" id="ret-pre-return-r" min="6" max="20" step="0.5" value="12" class="slider" />
+              <div class="range-labels"><span>6%</span><span>20%</span></div>
+            </div>
+            <div class="input-group">
+              <label for="ret-post-return">Post-Retirement Return (% p.a.)</label>
+              <input type="number" id="ret-post-return" value="7" min="4" max="12" step="0.25" />
+              <input type="range" id="ret-post-return-r" min="4" max="12" step="0.25" value="7" class="slider" />
+              <div class="range-labels"><span>4%</span><span>12%</span></div>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="result-card">
+              <div class="result-main"><span class="result-label">Monthly SIP Required</span><span class="result-value" id="ret-sip">₹0</span></div>
+              <div class="result-breakdown">
+                <div class="rb-item"><span class="rb-dot dot-principal"></span><span class="rb-label">Years to Retirement</span><span class="rb-val" id="ret-years-left">₹0</span></div>
+                <div class="rb-item"><span class="rb-dot dot-principal"></span><span class="rb-label">Monthly Expense at Retirement</span><span class="rb-val" id="ret-future-expense">₹0</span></div>
+                <div class="rb-item total-row"><span class="rb-dot dot-interest"></span><span class="rb-label">Corpus Required at Retirement</span><span class="rb-val" id="ret-corpus">₹0</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ad-slot-results-adjacent">
+        <span class="ad-tag-label">Advertisement</span>
+        <ins class="adsbygoogle" style="display:block; text-align:center;"
+             data-ad-layout="in-article"
+             data-ad-format="fluid"
+             data-ad-client="ca-pub-2401176048519015"
+             data-ad-slot="XXXXXXXXXX"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <article class="calc-guide-content">
+        <h2>How much do you need to retire in India?</h2>
+        <p>Retirement planning has three variables: <strong>how much you spend now</strong>, <strong>inflation</strong> between now and retirement, and <strong>how long retirement will last</strong>. This calculator uses the <em>real rate of return</em> approach (post-retirement return adjusted for inflation) to determine the corpus needed, then back-solves the monthly SIP required at your current age to reach that corpus.</p>
+        <h3>The core logic</h3>
+        <ol>
+          <li><strong>Future monthly expense</strong> = Current expense × (1 + inflation)<sup>years to retire</sup>. A ₹50K expense today at 6% inflation becomes ₹2.87L/month in 30 years.</li>
+          <li><strong>Real rate of return</strong> = (1 + post-ret return) / (1 + inflation) − 1. If post-retirement portfolio earns 7% and inflation is 6%, the real rate is 0.94% — because your purchasing power grows only slightly.</li>
+          <li><strong>Corpus at retirement</strong> = Present value of an annuity paying your future monthly expense over the retirement years at the real rate.</li>
+          <li><strong>Monthly SIP</strong> required today = corpus × r / [((1+r)<sup>n</sup> − 1) × (1+r)], where r is monthly pre-retirement return and n is months to retirement.</li>
+        </ol>
+        <h3>Worked Example — 30-year-old planning for retirement at 60</h3>
+        <p>Current monthly expense ₹50,000. Inflation 6%, pre-ret 12%, post-ret 7%. Retirement from 60 to 85 (25 years).</p>
+        <ul>
+          <li>Expense at age 60 = ₹50,000 × (1.06)<sup>30</sup> = <strong>₹2,87,174/month</strong></li>
+          <li>Real rate = (1.07 / 1.06) − 1 = 0.943% p.a. ≈ 0.078%/month</li>
+          <li>Corpus needed = PV of ₹2.87L/month for 300 months at 0.078%/month ≈ <strong>₹8.0 crore</strong></li>
+          <li>Monthly SIP (30 years at 12%) ≈ <strong>₹22,900/month</strong></li>
+        </ul>
+        <h3>Why the number looks huge</h3>
+        <p>₹8 crore seems scary, but factor in: (1) it's the <em>nominal</em> rupee amount 30 years from now — in today's purchasing power it's roughly ₹1.4 crore. (2) The monthly SIP need is only ₹22,900 — about 15% of a ₹1.5L monthly salary. Starting at 30 vs 40 halves the required SIP, because compounding over 30 years is vastly more powerful than over 20.</p>
+        <h3>Where to invest the SIP?</h3>
+        <ul>
+          <li><strong>Pre-retirement (growth phase):</strong> 70-80% equity (large-cap/flexi-cap/index), 20-30% debt. Long horizon absorbs volatility.</li>
+          <li><strong>Transition (5-10 years before retirement):</strong> Gradually shift to 50/50 equity/debt.</li>
+          <li><strong>Post-retirement:</strong> 30% equity + 70% debt/fixed income (SCSS, PMVVY, FDs, debt MFs) for stability. 7% is a reasonable blended return.</li>
+        </ul>
+        <h3>Common planning errors</h3>
+        <ul>
+          <li><strong>Underestimating lifespan.</strong> Planning for 80 when life expectancy for middle-class Indians retiring today is approaching 85 means outliving your money.</li>
+          <li><strong>Forgetting healthcare.</strong> Add a dedicated health corpus or a ₹25L+ senior citizen health insurance plan separately — a single serious illness can wipe out 1-2 years of retirement income.</li>
+          <li><strong>Using only FDs to project.</strong> FD rates (6-7%) don't beat inflation. Historically, equity has been the only asset class that reliably exceeds inflation over 20+ year horizons.</li>
+        </ul>
+      </article>
+
+      <section class="faq-section" style="padding: 0; margin: 0;">
+        <h2 style="font-size: 1.5rem; font-weight: 800; color: #0f172a; margin-bottom: 24px;">Frequently Asked Questions</h2>
+        <div class="faq-grid" style="grid-template-columns: 1fr; gap: 16px;">
+          <div class="faq-item">
+            <h3>What is a reasonable inflation rate to use?</h3>
+            <p>India's long-term average inflation is 5.5-6.5%. For retirement planning, use 6% as the mainstream assumption. If you expect premium lifestyle inflation (private school, premium healthcare), use 7%.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What return should I assume pre-retirement?</h3>
+            <p>For a growth-oriented SIP portfolio (70-80% equity, 30 years horizon), 11-13% is the historical range for Indian equity + modest debt. We default to 12%. Use 9-10% if you prefer a more conservative plan.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What return should I assume post-retirement?</h3>
+            <p>Post-retirement portfolios are conservative (20-30% equity, rest in debt/FDs/SCSS). Realistic return is 6-8%. We default to 7%. Remember: 7% nominal with 6% inflation leaves only 1% real purchasing power growth — your corpus must be big enough to last.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should I target "25x annual expense" as retirement corpus?</h3>
+            <p>The "25x rule" (US-origin) implies a 4% safe withdrawal rate. For India with 6% inflation and 7% post-ret return, the real rate is only 0.9%, so you actually need closer to 30-35x annual expense. Our calculator does this correctly via present-value of annuity math.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much more do I need if I retire 5 years earlier?</h3>
+            <p>Retiring at 55 instead of 60 means (a) 5 fewer years of contribution and compounding, and (b) 5 more years of retirement consumption. This typically requires 60-80% more corpus. Rerun the calculator with different retirement ages to see.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should I count my EPF / NPS / employer PF?</h3>
+            <p>Yes. Reduce the monthly SIP shown by what EPF and NPS will contribute. If your EPF accumulates ₹2 crore by retirement, you need ₹6 crore from SIP (for a ₹8 crore target). The calculator assumes zero existing retirement savings.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="calc-sidebar-col">
+      <div class="sidebar-widget">
+        <h4>All Financial Calculators</h4>
+        <div class="sidebar-links">
+          <a href="/emi/"><span class="sidebar-icon-span">🏠</span> EMI Calculator</a>
+          <a href="/home-loan-emi/"><span class="sidebar-icon-span">🏡</span> Home Loan EMI</a>
+          <a href="/car-loan-emi/"><span class="sidebar-icon-span">🚗</span> Car Loan EMI</a>
+          <a href="/personal-loan-emi/"><span class="sidebar-icon-span">💳</span> Personal Loan EMI</a>
+          <a href="/sip/"><span class="sidebar-icon-span">📈</span> SIP Calculator</a>
+          <a href="/lumpsum/"><span class="sidebar-icon-span">💰</span> Lumpsum Calculator</a>
+          <a href="/fd/"><span class="sidebar-icon-span">🏦</span> FD Calculator</a>
+          <a href="/rd/"><span class="sidebar-icon-span">🪙</span> RD Calculator</a>
+          <a href="/ppf/"><span class="sidebar-icon-span">📜</span> PPF Calculator</a>
+          <a href="/nps/"><span class="sidebar-icon-span">👴</span> NPS Calculator</a>
+          <a href="/sukanya-samriddhi/"><span class="sidebar-icon-span">👧</span> Sukanya Samriddhi</a>
+          <a href="/compound-interest/"><span class="sidebar-icon-span">💹</span> Compound Interest</a>
+          <a href="/gst/"><span class="sidebar-icon-span">🧾</span> GST Calculator</a>
+          <a href="/income-tax/"><span class="sidebar-icon-span">📋</span> Income Tax</a>
+          <a href="/hra/"><span class="sidebar-icon-span">🏢</span> HRA Calculator</a>
+          <a href="/gratuity/"><span class="sidebar-icon-span">🎓</span> Gratuity Calculator</a>
+          <a href="/tds/"><span class="sidebar-icon-span">📝</span> TDS Calculator</a>
+          <a href="/capital-gains/"><span class="sidebar-icon-span">📊</span> Capital Gains</a>
+          <a href="/salary-ctc/"><span class="sidebar-icon-span">💼</span> Salary CTC</a>
+          <a href="/retirement/" class="active"><span class="sidebar-icon-span">🌴</span> Retirement Planner</a>
+          <a href="/currency-converter/"><span class="sidebar-icon-span">💱</span> Currency Converter</a>
+        </div>
+      </div>
+
+      <div class="ad-slot-sidebar">
+        <span class="ad-tag-label">Advertisement</span>
+        <ins class="adsbygoogle" style="display:block"
+             data-ad-client="ca-pub-2401176048519015"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="rectangle, vertical"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </aside>
+  </div>
+
+  <section class="related-tools-section">
+    <h3>Related Calculators</h3>
+    <div class="related-grid">
+      <div class="related-card">
+        <span class="related-card-icon">📈</span>
+        <h4 class="related-card-title">SIP Calculator</h4>
+        <p class="related-card-desc">Project how a monthly SIP grows over time.</p>
+        <a href="/sip/" class="related-card-link">Calculate →</a>
+      </div>
+      <div class="related-card">
+        <span class="related-card-icon">👴</span>
+        <h4 class="related-card-title">NPS Calculator</h4>
+        <p class="related-card-desc">Dedicated retirement scheme with 80CCD(1B).</p>
+        <a href="/nps/" class="related-card-link">Calculate →</a>
+      </div>
+      <div class="related-card">
+        <span class="related-card-icon">📜</span>
+        <h4 class="related-card-title">PPF Calculator</h4>
+        <p class="related-card-desc">Tax-free 15-year compounded savings.</p>
+        <a href="/ppf/" class="related-card-link">Calculate →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="logo"><span class="logo-icon">₹</span>Daily Finance <span class="logo-fin">Calculator</span></a>
+        <p>Free financial calculators for India.<br>No signup. No data stored. Always free.<br>Updated for FY 2025-26.</p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Popular Calculators</h4>
+        <ul>
+          <li><a href="/emi/">EMI Calculator</a></li>
+          <li><a href="/home-loan-emi/">Home Loan EMI</a></li>
+          <li><a href="/car-loan-emi/">Car Loan EMI</a></li>
+          <li><a href="/personal-loan-emi/">Personal Loan EMI</a></li>
+          <li><a href="/sip/">SIP Calculator</a></li>
+          <li><a href="/lumpsum/">Lumpsum Calculator</a></li>
+          <li><a href="/fd/">FD Calculator</a></li>
+          <li><a href="/rd/">RD Calculator</a></li>
+          <li><a href="/ppf/">PPF Calculator</a></li>
+          <li><a href="/nps/">NPS Calculator</a></li>
+          <li><a href="/sukanya-samriddhi/">Sukanya Samriddhi</a></li>
+          <li><a href="/compound-interest/">Compound Interest</a></li>
+          <li><a href="/#tools">See all 21 calculators →</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact Us</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/disclaimer/">Financial Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Daily Finance Calculator. All rights reserved. | <a href="/privacy/">Privacy</a> | <a href="/terms/">Terms</a> | Not financial advice.</p>
+    </div>
+  </footer>
+
+  <script src="../_shared/app.js"></script>
+  <script src="../_shared/phase2.js"></script>
+</body>
+</html>
