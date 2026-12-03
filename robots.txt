@@ -1,0 +1,23 @@
+# dailyfinancecalculator.com — free finance calculators for India
+# All pages are safe to crawl. AI crawlers are allowed; we exist to be found.
+
+User-agent: *
+Allow: /
+
+# AI assistants (ChatGPT, Claude, Perplexity, Gemini, etc.) — allowed.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://dailyfinancecalculator.com/sitemap.xml

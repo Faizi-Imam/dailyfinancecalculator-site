@@ -1,0 +1,39 @@
+# Cloudflare Pages redirects.
+# Apex vs www: the site answers on BOTH; the primary canonical is the apex
+# (dailyfinancecalculator.com). We do NOT catch-all to index.html, because that
+# turns any typo into a soft 404 that Google eventually flags.
+
+# Legacy .html extensions → clean trailing-slash paths (defensive — no .html
+# files are shipped here, but anyone linking to them lands on the right place).
+/emi-calculator                           /emi/                            301
+/emi-calculator.html                      /emi/                            301
+/sip-calculator                           /sip/                            301
+/sip-calculator.html                      /sip/                            301
+/fd-calculator                            /fd/                             301
+/fd-calculator.html                       /fd/                             301
+/ppf-calculator                           /ppf/                            301
+/ppf-calculator.html                      /ppf/                            301
+/compound-interest-calculator             /compound-interest/              301
+/compound-interest-calculator.html        /compound-interest/              301
+/gst-calculator                           /gst/                            301
+/gst-calculator.html                      /gst/                            301
+/income-tax-calculator                    /income-tax/                     301
+/income-tax-calculator.html               /income-tax/                     301
+/currency-converter.html                  /currency-converter/             301
+
+# No-slash → with-slash (defensive — Cloudflare Pages already does this for
+# directory indexes, but a redirect makes the behaviour explicit).
+/emi                                      /emi/                            301
+/sip                                      /sip/                            301
+/lumpsum                                  /lumpsum/                        301
+/fd                                       /fd/                             301
+/ppf                                      /ppf/                            301
+/compound-interest                        /compound-interest/              301
+/gst                                      /gst/                            301
+/income-tax                               /income-tax/                     301
+/currency-converter                       /currency-converter/             301
+/about                                    /about/                          301
+/contact                                  /contact/                        301
+/privacy                                  /privacy/                        301
+/terms                                    /terms/                          301
+/disclaimer                               /disclaimer/                     301
