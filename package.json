@@ -4,7 +4,7 @@
   "private": true,
   "description": "Static monorepo: 21 free finance calculators for India. Deployed to Cloudflare Workers via wrangler.jsonc.",
   "scripts": {
-    "build": "echo 'No build step — static HTML/CSS/JS served directly by Cloudflare Workers.'",
+    "build": "node scripts/build-site.mjs",
     "deploy": "wrangler deploy"
   },
   "repository": {

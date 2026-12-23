@@ -82,6 +82,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../_shared/style.css" />
+  <!-- HEAD-INJECT:START -->
+  <!-- Google Funding Choices (CMP) — required for EEA/UK AdSense traffic -->
+  <script async src="https://fundingchoicesmessages.google.com/i/pub-2401176048519015?ers=1"></script>
+  <script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;';iframe.style.display='none';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+  <!-- AdSense Auto Ads -->
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({google_ad_client:"ca-pub-2401176048519015",enable_page_level_ads:true});</script>
+  <!-- Brand assets + social preview -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+  <meta name="theme-color" content="#0b4d2c" />
+  <meta property="og:site_name" content="Daily Finance Calculator" />
+  <meta property="og:image" content="https://dailyfinancecalculator.com/assets/og-default.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://dailyfinancecalculator.com/assets/og-default.svg" />
+<!-- HEAD-INJECT:END -->
+  <!-- BREADCRUMB-SCHEMA:INJECTED -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dailyfinancecalculator.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://dailyfinancecalculator.com/#tools"},{"@type":"ListItem","position":3,"name":"Salary CTC Calculator","item":"https://dailyfinancecalculator.com/salary-ctc/"}]}</script>
 </head>
 <body>
 
@@ -395,5 +413,30 @@
 
   <script src="../_shared/app.js"></script>
   <script src="../_shared/phase2.js"></script>
+
+  <section class="calc-faq" style="max-width:900px;margin:40px auto;padding:0 24px;">
+    <h2 style="color:#0f172a;font-size:1.6rem;margin-bottom:20px;">Frequently asked questions</h2>
+    
+    <details open style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">What is the difference between CTC, gross, and take-home salary?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">CTC (Cost to Company) is the total annual cost the employer incurs on you — fixed pay, variable pay, employer PF contribution, gratuity accrual, insurance premiums, and often notional values like meal allowances. Gross salary excludes employer's PF and benefit-fund contributions. Take-home is what hits your bank each month after employee PF, professional tax, income-tax TDS, and voluntary deductions (NPS Tier-I, insurance top-ups).</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">Why is my take-home much less than my CTC?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">A typical ₹20 lakh CTC breaks down roughly as: ₹18-18.5 lakh gross (after employer PF and gratuity accrual), minus ~₹30,000 employee PF, minus ~₹2,500 professional tax, minus ₹2-3 lakh income-tax TDS (old regime) or ₹1-1.5 lakh (new regime). Net take-home: ₹14-15 lakh — about 70-75% of CTC. The exact figure depends on tax regime choice, HRA structure, and voluntary deductions.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">How can I legally increase my take-home salary?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Restructure the salary with the employer (where permitted): maximise exempt components in the old regime — HRA (if you pay rent), LTA (for domestic travel), meal cards, gift vouchers up to ₹5,000/year, telephone/internet reimbursement, driver salary. In the new regime almost all of these are irrelevant; focus instead on NPS Tier-I up to ₹50,000 (still deductible under 80CCD(1B) even in the new regime).</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">Is employer PF contribution taxable?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Employer PF contribution up to 12% of basic salary is fully exempt and does not count in your gross taxable salary. Above that threshold, or combined employer contribution to PF, superannuation and NPS exceeding ₹7.5 lakh per year, the excess is taxable as a perquisite. Interest accrued on employee PF contributions above ₹2.5 lakh/year is also taxable.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">How do I calculate my in-hand salary quickly?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Rule of thumb for a salaried person below 50 with no major reimbursements: Monthly take-home ≈ (Annual CTC × 70% ÷ 12) for old regime with standard deductions, (Annual CTC × 73% ÷ 12) for new regime. At CTC ₹12 lakh: approximately ₹70,000/month take-home. At CTC ₹25 lakh: approximately ₹1.40 lakh/month take-home. Use the CTC calculator for your specific structure.</p>
+    </details>
+  </section>
 </body>
 </html>

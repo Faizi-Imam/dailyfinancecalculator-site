@@ -82,6 +82,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../_shared/style.css" />
+  <!-- HEAD-INJECT:START -->
+  <!-- Google Funding Choices (CMP) — required for EEA/UK AdSense traffic -->
+  <script async src="https://fundingchoicesmessages.google.com/i/pub-2401176048519015?ers=1"></script>
+  <script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;';iframe.style.display='none';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+  <!-- AdSense Auto Ads -->
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({google_ad_client:"ca-pub-2401176048519015",enable_page_level_ads:true});</script>
+  <!-- Brand assets + social preview -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+  <meta name="theme-color" content="#0b4d2c" />
+  <meta property="og:site_name" content="Daily Finance Calculator" />
+  <meta property="og:image" content="https://dailyfinancecalculator.com/assets/og-default.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://dailyfinancecalculator.com/assets/og-default.svg" />
+<!-- HEAD-INJECT:END -->
+  <!-- BREADCRUMB-SCHEMA:INJECTED -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dailyfinancecalculator.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://dailyfinancecalculator.com/#tools"},{"@type":"ListItem","position":3,"name":"Capital Gains Calculator","item":"https://dailyfinancecalculator.com/capital-gains/"}]}</script>
 </head>
 <body>
 
@@ -394,5 +412,30 @@
 
   <script src="../_shared/app.js"></script>
   <script src="../_shared/phase2.js"></script>
+
+  <section class="calc-faq" style="max-width:900px;margin:40px auto;padding:0 24px;">
+    <h2 style="color:#0f172a;font-size:1.6rem;margin-bottom:20px;">Frequently asked questions</h2>
+    
+    <details open style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">What is the difference between short-term and long-term capital gains?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">The holding period threshold depends on the asset class. For listed equity shares and equity mutual funds: holdings over 12 months qualify as long-term (LTCG), under 12 months as short-term (STCG). For debt mutual funds purchased after 1 April 2023: all gains are treated as short-term regardless of holding period (taxed at slab rate). For residential property and unlisted shares: 24 months is the LTCG threshold.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">How is LTCG on equity taxed?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">LTCG on listed equity and equity mutual funds exceeding ₹1.25 lakh in a financial year is taxed at 12.5% without indexation benefit (change effective from FY 2024-25; earlier it was 10% + grandfathered pre-2018 gains). The first ₹1.25 lakh of LTCG each year is exempt. STCG on the same assets is taxed at 20% flat.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">How is property capital gain calculated?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Sale price minus (indexed cost of acquisition + indexed cost of improvement + transfer expenses). Indexation uses the Cost Inflation Index (CII) published by the CBDT for the acquisition and sale years. For property sold after 23 July 2024, you can choose between 12.5% without indexation OR 20% with indexation — whichever produces lower tax. This dual option applies only to property acquired before 23 July 2024.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">How can I save capital gains tax on property sale?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Main options: (a) Section 54 — buy or construct a residential property within specified timeframes (1 year before or 2 years after sale for purchase, 3 years for construction) to exempt the LTCG. (b) Section 54EC — invest up to ₹50 lakh in specified bonds (NHAI, REC) within 6 months of sale, 5-year lock-in. (c) Section 54F — if selling a non-residential asset, invest full sale proceeds in one residential property to claim exemption.</p>
+    </details>
+    <details style="border-bottom:1px solid #e5e7eb;padding:14px 0;">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;color:#0f172a;">Do I need to pay advance tax on capital gains?</summary>
+      <p style="margin-top:10px;color:#475569;line-height:1.7;">Yes, if your total tax liability for the year exceeds ₹10,000. Advance tax is payable in four instalments (15% by 15 June, 45% cumulative by 15 Sept, 75% by 15 Dec, 100% by 15 March). Capital gains income is treated as accrued when the sale happens, so plan the next advance-tax instalment accordingly and factor it into the sale timing if you have flexibility.</p>
+    </details>
+  </section>
 </body>
 </html>

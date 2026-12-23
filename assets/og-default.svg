@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#064e2e"/>
+      <stop offset="1" stop-color="#0b4d2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(90,170)">
+    <rect width="140" height="140" rx="22" fill="#ffffff"/>
+    <text x="70" y="102" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="96" font-weight="800" fill="#0b4d2c">₹</text>
+  </g>
+  <text x="270" y="230" font-family="Inter, system-ui, sans-serif" font-size="74" font-weight="800" fill="#ffffff">Daily Finance Calculator</text>
+  <text x="270" y="300" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="500" fill="#d1fae5">21 free finance calculators for India</text>
+  <text x="270" y="350" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="400" fill="#a7f3d0">EMI · SIP · FD · PPF · Tax · NPS · HRA · and more</text>
+  <text x="270" y="400" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="400" fill="#86efac">Updated for FY 2025–26 · No signup</text>
+  <g transform="translate(270,450)">
+    <rect width="320" height="56" rx="28" fill="#059669"/>
+    <text x="160" y="37" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#ffffff">dailyfinancecalculator.com</text>
+  </g>
+</svg>
